@@ -328,3 +328,4 @@ $ probe-rs run --chip nrf52840_xxAA hello_rust/zephyr/zephyr.elf
 * 動かすには多少調整が必要
 * Lチカ、I2C、Bluetoothくらいは頑張ればなんとか
 * 公式リポジトリは7月くらいで止まってるので進むといいなぁ
+* 試したコードはこちら: https://github.com/ciniml/zephyr_rust_examples
